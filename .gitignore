@@ -1,0 +1,51 @@
+
+---
+
+## `.gitignore`
+
+```gitignore
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- Virtualenv ----
+.venv/
+venv/
+ENV/
+env/
+
+# ---- OS / Editor ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Logs ----
+*.log
+
+# ---- Artifacts (generated) ----
+src/artifacts/
+# If you later decide you WANT to version a promoted model, comment out the line above
+# and selectively ignore only runs:
+# src/artifacts/runs/
+
+# ---- Data cache ----
+src/data/
+data/

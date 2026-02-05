@@ -1,0 +1,10 @@
+services:
+  digit-ml:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    ports:
+      - "8000:8000"
+    volumes:
+      # Let you promote a run on host and the container immediately sees it
+      - ./src/artifacts/best:/app/src/artifacts/best:ro
